@@ -1,0 +1,36 @@
+{
+  "files": {
+    "main.css": "/static/css/main.bbe83f9e.css",
+    "main.js": "/static/js/main.cca49918.js",
+    "static/media/picture17.jpg": "/static/media/picture17.07d5a768c263df2b0aa0.jpg",
+    "static/media/tailwind.png": "/static/media/tailwind.3549d9e451d7abb96934.png",
+    "static/media/bootstrap.png": "/static/media/bootstrap.4480edc55f26c0a0f9bd.png",
+    "static/media/blog4.jpg": "/static/media/blog4.8467150558bf3d312f5f.jpg",
+    "static/media/picture19.jpg": "/static/media/picture19.81a44f6615fc76e3e73b.jpg",
+    "static/media/blog6.jpg": "/static/media/blog6.4858a7c10141e36f7d81.jpg",
+    "static/media/blog1.jpg": "/static/media/blog1.c07ead216a97abbeee14.jpg",
+    "static/media/blog3.jpg": "/static/media/blog3.998d3d1238d428a6b715.jpg",
+    "static/media/resume.pdf": "/static/media/resume.f2a52e40e8210d1b21ca.pdf",
+    "static/media/blog2.jpg": "/static/media/blog2.b280e2868d8ebc8909f0.jpg",
+    "static/media/pwa.png": "/static/media/pwa.f3903c64a5003ccdea37.png",
+    "static/media/blog5.jpg": "/static/media/blog5.c77a70e0d1eb309db67e.jpg",
+    "static/media/img-6.jpg": "/static/media/img-6.72e68ca4e04a57a59588.jpg",
+    "static/media/react.png": "/static/media/react.3c196e27543451798f3d.png",
+    "static/media/sass.png": "/static/media/sass.114e04002c26b1ba75ba.png",
+    "static/media/img-3.jpg": "/static/media/img-3.ce5f8cfa7a087e14421c.jpg",
+    "static/media/img-5.jpg": "/static/media/img-5.51287d909777d944f677.jpg",
+    "static/media/img-4.jpg": "/static/media/img-4.96caf25b65a19ed0cbe8.jpg",
+    "static/media/img-2.jpg": "/static/media/img-2.b0e270c418c26ecd7309.jpg",
+    "static/media/css.png": "/static/media/css.7ade9265dc9bd2c6bc82.png",
+    "static/media/html.png": "/static/media/html.e7a936432435be030e1c.png",
+    "static/media/javascript.png": "/static/media/javascript.b53de0f8c513f9e8b378.png",
+    "static/media/img-1.jpg": "/static/media/img-1.9bb144f1f837c5ad9432.jpg",
+    "index.html": "/index.html",
+    "main.bbe83f9e.css.map": "/static/css/main.bbe83f9e.css.map",
+    "main.cca49918.js.map": "/static/js/main.cca49918.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.bbe83f9e.css",
+    "static/js/main.cca49918.js"
+  ]
+}
